@@ -22,6 +22,7 @@ Host markov
     IdentitiesOnly yes
 
 Host *
+    KexAlgorithms ^mlkem768x25519-sha256
     AddKeysToAgent no
     UseKeychain no
     UserKnownHostsFile ~/.ssh/known_hosts
