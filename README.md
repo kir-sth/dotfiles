@@ -10,18 +10,23 @@ Personal macOS dotfiles designed for Apple Silicon and managed with [`chezmoi`](
 
 ## Stack
 
-| Category         | Tools                                                            |
-| ---------------- | ---------------------------------------------------------------- |
-| System           | chezmoi, mole, rbw, bumblebee                                    |
-| Terminal & Shell | Ghostty, Zellij, zsh (sheldon, starship, fzf, atuin)             |
-| CLI Essentials   | yazi, zoxide, bat, eza, fd, ripgrep, jaq, moor                   |
-| CLI Extras       | dust, procs, bottom, ffmpeg, ouch, delta, freeze, gum            |
-| Editor / IDE     | Helix, Zed                                                       |
-| Runtimes         | mise, Bun, Python, Go, Rust, Swift                               |
-| Development      | lazygit, lazydocker, sqlit-tui, gh, just, ghgrab, glow, jnv, ttl |
-| Infrastructure   | OpenTofu, OrbStack                                               |
-| AI               | code2prompt, Crush, Codex                                        |
-| Apps             | Zen, Telegram, Better Resource Monitor, IINA, Figma, AmneziaVPN  |
+| Category          | Tools                                                           |
+| ----------------- | --------------------------------------------------------------- |
+| System & Security | brew, mas, chezmoi, rbw, mole, bumblebee                        |
+| Shell             | zsh, sheldon, starship, atuin, fzf, gum, delta                  |
+| Terminal          | Ghostty, Zellij                                                 |
+| Files & Search    | yazi, zoxide, eza, fd, ripgrep, moor                            |
+| Text & Data       | bat, jaq, jnv, glow                                             |
+| Monitors          | procs, bottom, dust                                             |
+| Network           | ttl                                                             |
+| Media & Archives  | ffmpeg, ouch, freeze                                            |
+| Editors           | Helix, Zed                                                      |
+| VCS & Forge       | git, lazygit, gh, ghgrab                                        |
+| Dev Workflow      | just, adb                                                       |
+| Runtimes          | mise, Bun, Python, Go, Rust, Swift                              |
+| Infrastructure    | sqlit-tui, lazydocker, OrbStack, OpenTofu                       |
+| AI                | code2prompt, Crush, Codex                                       |
+| Apps              | Zen, Telegram, Figma, IINA, AmneziaVPN, Better Resource Monitor |
 
 ## Configuration
 
