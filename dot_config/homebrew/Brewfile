@@ -36,7 +36,6 @@ brew "charmbracelet/tap/crush", trusted: true
 brew "charmbracelet/tap/freeze", trusted: true
 brew "charmbracelet/tap/glow", trusted: true
 brew "charmbracelet/tap/gum", trusted: true
-cask "amneziavpn"
 cask "android-platform-tools"
 cask "codex"
 cask "figma"
@@ -46,5 +45,6 @@ cask "iina"
 cask "orbstack"
 cask "zed"
 cask "zen"
+mas "AmneziaVPN", id: 1600529900
 mas "Better Resource Monitor", id: 6758237306
 mas "Telegram", id: 747648890
